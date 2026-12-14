@@ -1,7 +1,5 @@
 # Gabriel Pereira
 
-Ciência da Computação | Técnico em ADS  
-Entusiasta por tecnologia, dados e computação, com foco em soluções eficientes e escaláveis.
 
 ---
 
